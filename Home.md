@@ -1,4 +1,5 @@
-Welcome to the codeBelle wiki!
-
+2016年度enPiTのチームCodeBelleのWikiです。
 
 # Contents
+* [コーディング規約](https://github.com/tantan5/codeBelle/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
+* [テスト規約](https://github.com/tantan5/codeBelle/wiki/%E3%83%86%E3%82%B9%E3%83%88%E8%A6%8F%E7%B4%84)
